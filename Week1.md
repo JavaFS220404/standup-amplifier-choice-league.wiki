@@ -1,6 +1,6 @@
 Welcome to the standup-amplifier-choice-league wiki!
 
-# Thursday
+# **Thursday**
 ## Hubert
 aaa
 ## Paweł
@@ -8,5 +8,5 @@ aaa
 ## Tanuja
 aa
 
-# Friday
+# **Friday**
 example text
