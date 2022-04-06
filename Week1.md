@@ -1,6 +1,6 @@
 Welcome to the standup-amplifier-choice-league wiki!
 
-# **Thursday**
+# Thursday-070422
 ## Hubert
 aaa
 ## Paweł
@@ -8,5 +8,10 @@ aaa
 ## Tanuja
 aa
 
-# Friday
-example text
+# Friday-080422
+## Hubert
+aaa
+## Paweł
+aaa
+## Tanuja
+aa
