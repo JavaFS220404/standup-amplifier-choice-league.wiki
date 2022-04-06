@@ -8,5 +8,5 @@ aaa
 ## Tanuja
 aa
 
-# **Friday**
+# Friday
 example text
