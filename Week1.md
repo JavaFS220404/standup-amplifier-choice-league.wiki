@@ -2,7 +2,7 @@ Welcome to the standup-amplifier-choice-league wiki!
 
 # Thursday-070422
 ## Hubert
-aaa
+Yesterday I practiced Bash commands and I started to read topics in RevaturePro. Today I plan to start the video-lessons about Java.
 ## Paweł
 Yesterday I cleaned up my GitHub account a bit: made some incomplete and faulty projects private. I also earned two stars for challenges on HackerRank. Today after training I plan on browsing through HackerRank a bit more to see what challenges are available.
 ## Tanuja
