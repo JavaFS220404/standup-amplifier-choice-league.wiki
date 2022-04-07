@@ -4,7 +4,7 @@ Welcome to the standup-amplifier-choice-league wiki!
 ## Hubert
 aaa
 ## Paweł
-aaa
+Yesterday I cleaned up my GitHub account a bit: made some incomplete and faulty projects private. I also earned two stars for challenges on HackerRank. Today after training I plan on browsing through HackerRank a bit more to see what challenges are available.
 ## Tanuja
 aa
 
