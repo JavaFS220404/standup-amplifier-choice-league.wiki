@@ -14,4 +14,4 @@ Yesterday, I completed 8 basic exercises about Java on HackerRank.com. Today, I 
 ## Paweł
 Yesterday after finishing training I reviewed Project 1 on Github. Then I went to HackerRank to solve some tasks and earned the third star. Today after classes with Tim I am planning on reviewing all the theory that we covered this week to prepare for QC next week.
 ## Tanuja
-aa
+Yesterday, after the training I have practiced UNIX commands. Then I went through ERS Projecct1 materials. I have planned to learn Java Basics, but I couldn't do that and I am probably doing that today after the training session. Today I will be reading about "enum" and also going through today's training topics.
