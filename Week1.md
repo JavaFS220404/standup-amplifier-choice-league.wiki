@@ -10,7 +10,7 @@ aa
 
 # Friday-080422
 ## Hubert
-Yesterday, I completed 8 basic exercises about Java on HackerRank.com. Today I will solve the problem with numeration in the exercise "Java Static Initializer Block" and continue with exercises from the "Introduction" section.
+Yesterday, I completed 8 basic exercises about Java on HackerRank.com. Today, I will solve the problem with numeration in the exercise "Java Static Initializer Block" and continue with exercises from the "Introduction" section.
 ## Paweł
 Yesterday after finishing training I reviewed Project 1 on Github. Then I went to HackerRank to solve some tasks and earned the third star. Today after classes with Tim I am planning on reviewing all the theory that we covered this week to prepare for QC next week.
 ## Tanuja
