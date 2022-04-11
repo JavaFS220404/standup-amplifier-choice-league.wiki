@@ -4,7 +4,7 @@ During the weekend, I reviewed the training materials for today's activities (qu
 ## Paweł
 During the weekend I was reading the notes from our last week's lectures. Today I am planning on doing the tests and to study more for the wednesday's QCs.
 ## Tanuja
-Yesterday, I have read about practiced Git and GitHub and practiced the commands. Today I will be learning Java basics and also going through the Project repository which we got in today's session.
+Over the weekend, I have reviewed Week1 notes and also RevaturePro content for Week1. Today I am planning to take Quiz & Test and prepare for Wednesday#s QC.
 
 # Tuesday-120422
 ## Hubert
