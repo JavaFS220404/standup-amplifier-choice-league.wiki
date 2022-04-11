@@ -1,6 +1,6 @@
 # Monday-110422
 ## Hubert
-Yesterday, I practiced Bash commands and I started to read topics in RevaturePro. Today, I plan to start the video-lessons about Java.
+During the weekend, I reviewed the training materials for today's activities (quiz and 1to1). Today, I will practice my Java skills on Hackerrank.com.
 ## Paweł
 During the weekend I was reading the notes from our last week's lectures. Today I am planning on doing the tests and to study more for the wednesday's QCs.
 ## Tanuja
