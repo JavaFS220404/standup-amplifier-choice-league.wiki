@@ -1,5 +1,3 @@
-Welcome to the standup-amplifier-choice-league wiki!
-
 # Thursday-070422
 ## Hubert
 Yesterday, I practiced Bash commands and I started to read topics in RevaturePro. Today, I plan to start the video-lessons about Java.
