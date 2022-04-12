@@ -10,7 +10,7 @@ Over the weekend, I have reviewed Week1 notes and also RevaturePro content for W
 ## Hubert
 Yesterday, I completed all but one exercise in Java - Introduction and I read the guideline regarding QCs. Today, I am going to finish the last exercise and continue to study for tomorrow's QCs.
 ## Paweł
-aaa
+Yesterday I learned a lot and reviewed last week's materials for mock interviews with Tim. Afterwards I reviewed the Project 1 a bit and then performed coding challenges on HackerRang. Totay after the training sessions I will study for tomorrow's QCs.
 ## Tanuja
 aaa
 
