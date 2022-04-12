@@ -1,5 +1,3 @@
-Welcome to the standup-amplifier-choice-league wiki!
-
 # Monday-180422
 ## Hubert
 aaa
