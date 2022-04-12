@@ -12,7 +12,7 @@ Yesterday, I completed all but one exercise in Java - Introduction and I read th
 ## Paweł
 Yesterday I learned a lot and reviewed last week's materials for mock interviews with Tim. Afterwards I reviewed the Project 1 a bit and then performed coding challenges on HackerRang. Totay after the training sessions I will study for tomorrow's QCs.
 ## Tanuja
-aaa
+Yesterday, I have reviewed Java basics one more time and practiced a few java code snippets including the ones from code quiz. After the training session I will be reviewing notes on today's content and will be preparing for tomorrow's QC's.
 
 # Wednesday-130422
 ## Hubert
