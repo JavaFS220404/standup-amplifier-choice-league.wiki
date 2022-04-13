@@ -16,7 +16,7 @@ Yesterday, I have reviewed Java basics one more time and practiced a few java co
 
 # Wednesday-130422
 ## Hubert
-aaa
+Yesterday, I prepared myself for the QCs. Today, I will practice Java on Hackerrank.com.
 ## Paweł
 aaa
 ## Tanuja
