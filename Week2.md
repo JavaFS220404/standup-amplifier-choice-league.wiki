@@ -18,7 +18,7 @@ Yesterday, I have reviewed Java basics one more time and practiced a few java co
 ## Hubert
 Yesterday, I prepared myself for the QCs. Today, I will practice Java on Hackerrank.com.
 ## Paweł
-aaa
+Yesterday I took part in the training and prepared myself for QC. Today after classes I will do Hackerrank challenges and be learning more about exceptions.
 ## Tanuja
 Yesterday I have reviewed Training notes and prepared for QC. Today I will be reviewing the training Notes and then will start with Hackerrank.
 
