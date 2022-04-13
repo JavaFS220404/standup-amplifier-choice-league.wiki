@@ -20,7 +20,7 @@ Yesterday, I prepared myself for the QCs. Today, I will practice Java on Hackerr
 ## Paweł
 aaa
 ## Tanuja
-aaa
+Yesterday I have reviewed Training notes and prepared for QC. Today I will be reviewing the training Notes and then will start with Hackerrank.
 
 # Thursday-140422
 ## Hubert
