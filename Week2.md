@@ -26,7 +26,7 @@ Yesterday I have reviewed Training notes and prepared for QC. Today I will be re
 ## Hubert
 aaa
 ## Paweł
-aaa
+Yesterday I took part in the training and the QC. Afterwards I worked on 2 HackerRank challenges. Today I intend to take part in the training and afterwards review the training materials for this week since today is the last day of training due to the Easter Holidays.
 ## Tanuja
 aaa
 
