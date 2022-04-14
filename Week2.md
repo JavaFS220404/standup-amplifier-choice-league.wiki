@@ -28,7 +28,7 @@ Yesterday, I practiced my Java skills on Hackerrank.com. Today, I will try to do
 ## Paweł
 Yesterday I took part in the training and the QC. Afterwards I worked on 2 HackerRank challenges. Today I intend to take part in the training and afterwards review the training materials for this week since today is the last day of training due to the Easter Holidays.
 ## Tanuja
-Yesterday I have practiced with the Maven and JUnit demo project and reviewed rest of the Training notes. Today after the training session, I will be  the training Notes and then will practice in Hackerrank.
+Yesterday I have practiced with the Maven and JUnit demo project and reviewed rest of the Training notes. Today after the training session, I will be  reviewing the training Notes and then practice in Hackerrank.
 
 
 # Friday-150422
