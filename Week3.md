@@ -1,14 +1,6 @@
-# Monday-180422
-## Hubert
-aaa
-## Paweł
-aaa
-## Tanuja
-aaa
-
 # Tuesday-190422
 ## Hubert
-aaa
+During our break, I have reviewed my notes. Today, I will review the demo codes Tim provided us.
 ## Paweł
 aaa
 ## Tanuja
