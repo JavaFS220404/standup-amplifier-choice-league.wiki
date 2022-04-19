@@ -2,7 +2,7 @@
 ## Hubert
 During our break, I have reviewed my notes. Today, I will review the demo codes Tim provided us.
 ## Paweł
-aaa
+During the previous workday I did some self-work. I read the notes from the entire week, then I took a Java course on RevaturePro. Then I performed a RevaturePro test on Java. Afterwards I reviewed the comments in the code for our Project 1 for a bit and did HackerRank challenges. Today is a review day, so I will be doing tests, interviews and the QC.
 ## Tanuja
 aaa
 
