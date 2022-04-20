@@ -10,7 +10,7 @@ During the long weekend I have prepared for Today's Quiz on Week2 content. Today
 ## Hubert
 Yesterday, I started to work on Project1. Today, I will continue to work on it.
 ## Paweł
-aaa
+Yesterday I started working on passing two tests in Project1, however I was not able to implement the proper logic. Today, after classes I will give it another go if we have enough knowledge regarding database connectivity.
 ## Tanuja
 aaa
 
