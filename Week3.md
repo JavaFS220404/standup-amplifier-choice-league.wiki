@@ -12,7 +12,8 @@ Yesterday, I started to work on Project1. Today, I will continue to work on it.
 ## Paweł
 Yesterday I started working on passing two tests in Project1, however I was not able to implement the proper logic. Today, after classes I will give it another go if we have enough knowledge regarding database connectivity.
 ## Tanuja
-aaa
+Yesterday, I have started working on Project1, gone through some of the files related to User. Added some fields in User and related methods in UserService. Today I will be reviewing training notes and continue working with Project1.
+
 
 # Thursday-210422
 ## Hubert
