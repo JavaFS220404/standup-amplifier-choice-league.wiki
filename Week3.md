@@ -19,7 +19,7 @@ Yesterday, I have started working on Project1, gone through some of the files re
 ## Hubert
 aaa
 ## Paweł
-aaa
+Yesterday I spent the whole day in training. Today, if we have spare time after training, I will try to complete the DB connection in my Project1.
 ## Tanuja
 aaa
 
