@@ -17,7 +17,7 @@ Yesterday, I have started working on Project1, gone through some of the files re
 
 # Thursday-210422
 ## Hubert
-aaa
+Yesterday, I worked on my Project1. Today, I will continue.
 ## Paweł
 Yesterday I spent the whole day in training. Today, if we have spare time after training, I will try to complete the DB connection in my Project1.
 ## Tanuja
