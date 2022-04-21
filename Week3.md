@@ -21,7 +21,8 @@ Yesterday, I worked on my Project1. Today, I will continue.
 ## Paweł
 Yesterday I spent the whole day in training. Today, if we have spare time after training, I will try to complete the DB connection in my Project1.
 ## Tanuja
-Yesterday I have reviewed the Training notes and worked a little bit on P1.
+Yesterday I have reviewed the Training notes and worked a little bit on P1. Today I will be reviewing Today's training notes and continue working with 
+P1.
 
 # Friday-220422
 ## Hubert
