@@ -26,7 +26,7 @@ P1.
 
 # Friday-220422
 ## Hubert
-aaa
+Yesterday, I worked on my Project1. Today, I will continue.
 ## Paweł
 aaa
 ## Tanuja
