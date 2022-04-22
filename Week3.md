@@ -30,4 +30,4 @@ Yesterday, I worked on my Project1. Today, I will complete some exercises on Hac
 ## Paweł
 Yesterday I spent the day on learning SQL and on QC. Today I will revise SQL material from this week and prepare my own study notes.
 ## Tanuja
-aaa
+Yesterday I have received practiced the Training notes and Postgres SQL commands. Today I will be reviewing Today's training notes and continue working with P1.
