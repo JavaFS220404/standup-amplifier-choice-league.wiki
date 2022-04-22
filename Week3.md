@@ -26,7 +26,7 @@ P1.
 
 # Friday-220422
 ## Hubert
-Yesterday, I worked on my Project1. Today, I will continue.
+Yesterday, I worked on my Project1. Today, I will complete some exercises on Hackerrank.com.
 ## Paweł
 aaa
 ## Tanuja
