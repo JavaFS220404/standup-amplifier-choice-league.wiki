@@ -28,6 +28,6 @@ P1.
 ## Hubert
 Yesterday, I worked on my Project1. Today, I will complete some exercises on Hackerrank.com.
 ## Paweł
-aaa
+Yesterday I spent the day on learning SQL and on QC. Today I will revise SQL material from this week and prepare my own study notes.
 ## Tanuja
 aaa
