@@ -26,7 +26,7 @@ P1.
 
 # Friday-220422
 ## Hubert
-Yesterday, I worked on my Project1. Today, I will complete some exercises on Hackerrank.com.
+Yesterday, I worked on my Project1. During the weekend, I will complete some exercises on Hackerrank.com.
 ## Paweł
 Yesterday I spent the day on learning SQL and on QC. Today I will revise SQL material from this week and prepare my own study notes.
 ## Tanuja
