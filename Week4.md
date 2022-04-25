@@ -1,6 +1,6 @@
 # Monday-250422
 ## Hubert
-aaa
+During the weekend, I studied for quizzes. Today, I will work on my project.
 ## Paweł
 aaa
 ## Tanuja
