@@ -9,7 +9,7 @@ During the weekend I have prepared for Today's  Quiz. Today I will continue work
 
 # Tuesday-260422
 ## Hubert
-aaa
+Yesterday, I created my database for Project1. Today, I will try to complete console functionalities in my project.
 ## Paweł
 Yesterday I took part in the tests and 1on1 interviews. Afterwards I implemented DB connection and mock menu logic for my Project1 and pushed them to Github. Today I need to implement my Project1 DB tables based on the project requirements to be able to test more concrete logic.
 ## Tanuja
