@@ -11,7 +11,7 @@ During the weekend I have prepared for Today's  Quiz. Today I will continue work
 ## Hubert
 aaa
 ## Paweł
-aaa
+Yesterday I took part in the tests and 1on1 interviews. Afterwards I implemented DB connection and mock menu logic for my Project1 and pushed them to Github. Today I need to implement my Project1 DB tables based on the project requirements to be able to test more concrete logic.
 ## Tanuja
 aaa
 
