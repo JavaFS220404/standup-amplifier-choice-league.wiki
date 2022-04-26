@@ -13,7 +13,7 @@ Yesterday, I created my database for Project1. Today, I will try to complete con
 ## Paweł
 Yesterday I took part in the tests and 1on1 interviews. Afterwards I implemented DB connection and mock menu logic for my Project1 and pushed them to Github. Today I need to implement my Project1 DB tables based on the project requirements to be able to test more concrete logic.
 ## Tanuja
-aaa
+Yesterday worked with P1. I have completed DB connectivity using JDBC and created sql script for P1 DB creation. Today I will be working with User module.   
 
 # Wednesday-270422
 ## Hubert
