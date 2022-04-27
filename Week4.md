@@ -21,7 +21,8 @@ aaa
 ## Paweł
 aaa
 ## Tanuja
-aaa
+Yesterday I have worked with P1 and completed implementing User module. Today I will start working with Reimbursement module, review yesterday's and today's notes, also planning to practice for Sql code challenge in HackerRank. 
+
 
 # Thursday-280422
 ## Hubert
