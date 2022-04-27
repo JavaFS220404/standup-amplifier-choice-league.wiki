@@ -19,7 +19,7 @@ Yesterday worked with P1. I have completed DB connectivity using JDBC and create
 ## Hubert
 aaa
 ## Paweł
-aaa
+Yesterday I was rehearsing my SQL knowledge and working on P1. Today I will be learning SQL some more before tomorrow's tests.
 ## Tanuja
 Yesterday I have worked with P1 and completed implementing User module. Today I will start working with Reimbursement module, review yesterday's and today's notes, also planning to practice for Sql code challenge in HackerRank. 
 
