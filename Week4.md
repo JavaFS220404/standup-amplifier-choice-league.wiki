@@ -28,9 +28,9 @@ Yesterday I have worked with P1 and completed implementing User module. Today I 
 ## Hubert
 Yesterday, I practiced my SQL skills. Today, I will try to resolve some challenges in Hackerrank.com.
 ## Silvan
-aaa
+Yesterday, I practiced some SQL Query for todays Quiz and on the Weekend I plan to work on the Project doing the Reimbursement DAO and the Servlets.
 ## Tanuja
-aaa
+Free day.
 
 # Friday-290422
 ## Hubert
