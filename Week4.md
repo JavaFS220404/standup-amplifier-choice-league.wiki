@@ -17,7 +17,7 @@ Yesterday worked with P1. I have completed DB connectivity using JDBC and create
 
 # Wednesday-270422
 ## Hubert
-aaa
+Yesterday, I worked on my Project1. Today, I will practice on SQL queries.
 ## Paweł
 Yesterday I was rehearsing my SQL knowledge and working on P1. Today I will be learning SQL some more before tomorrow's tests.
 ## Tanuja
