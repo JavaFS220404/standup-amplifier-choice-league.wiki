@@ -27,7 +27,7 @@ Yesterday I have worked with P1 and completed implementing User module. Today I 
 # Thursday-280422
 ## Hubert
 aaa
-## Paweł
+## Silvan
 aaa
 ## Tanuja
 aaa
@@ -35,7 +35,7 @@ aaa
 # Friday-290422
 ## Hubert
 aaa
-## Paweł
+## Silvan
 aaa
 ## Tanuja
 aaa
