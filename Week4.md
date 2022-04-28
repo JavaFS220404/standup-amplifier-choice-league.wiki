@@ -30,7 +30,7 @@ Yesterday, I practiced my SQL skills. Today, I will try to resolve some challeng
 ## Silvan
 Yesterday, I practiced some SQL Query for todays Quiz and on the Weekend I plan to work on the Project doing the Reimbursement DAO and the Servlets.
 ## Tanuja
-Free day.
+Yesterday I worked with P1 and Today I will be reviewing Today's notes and practice Sql.
 
 # Friday-290422
 ## Hubert
