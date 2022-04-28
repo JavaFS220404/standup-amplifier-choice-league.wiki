@@ -26,7 +26,7 @@ Yesterday I have worked with P1 and completed implementing User module. Today I 
 
 # Thursday-280422
 ## Hubert
-aaa
+Yesterday, I practiced my SQL skills. Today, I will try to resolve some challenges in Hackerrank.com.
 ## Silvan
 aaa
 ## Tanuja
