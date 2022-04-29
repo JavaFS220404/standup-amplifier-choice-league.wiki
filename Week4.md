@@ -36,6 +36,6 @@ Yesterday I worked with P1 and Today I will be reviewing Today's notes and pract
 ## Hubert
 Yesterday, I reviewed the notes about HTML and JavaScript. During the weekend, I will work on my Project1.
 ## Silvan
-aaa
+Yesterday after the lecture I reviewed the notes About HTML and JS. On the Weekend I'm going to work on the Project.
 ## Tanuja
 aaa
