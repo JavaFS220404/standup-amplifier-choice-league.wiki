@@ -34,7 +34,7 @@ Yesterday I worked with P1 and Today I will be reviewing Today's notes and pract
 
 # Friday-290422
 ## Hubert
-aaa
+Yesterday, I reviewed the notes about HTML and JavaScript. During the weekend, I will work on my Project1.
 ## Silvan
 aaa
 ## Tanuja
