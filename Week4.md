@@ -38,4 +38,4 @@ Yesterday, I reviewed the notes about HTML and JavaScript. During the weekend, I
 ## Silvan
 Yesterday after the lecture I reviewed the notes About HTML and JS. On the Weekend I'm going to work on the Project.
 ## Tanuja
-aaa
+Yesterday I have reviewed training notes and practiced Sql in HackerRank. In the weekend I am planning to continue working with P1. 
