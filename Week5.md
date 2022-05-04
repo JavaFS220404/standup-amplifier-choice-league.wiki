@@ -1,19 +1,3 @@
-# Monday-020522
-## Hubert
-aaa
-## Paweł
-aaa
-## Tanuja
-aaa
-
-# Tuesday-030522
-## Hubert
-aaa
-## Paweł
-aaa
-## Tanuja
-aaa
-
 # Wednesday-040522
 ## Hubert
 aaa
