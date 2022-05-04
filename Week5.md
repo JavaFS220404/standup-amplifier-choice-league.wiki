@@ -3,7 +3,7 @@
 ## Hubert
 aaa
 ## Silvan
-aaa
+Yesterday I finished my Reimbursement DAO, and prepared for the Reimbursement Frontend. I also finished the User Frontend.
 ## Tanuja
 aaa
 
