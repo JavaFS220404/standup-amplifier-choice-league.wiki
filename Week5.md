@@ -13,7 +13,8 @@ aaa
 ## Silvan
 Yesterday I reviewed the last 2 weeks notes for the QC today. On the weekend I'm going to work on the project.
 ## Tanuja
-aaa
+Yesterday I have worked on Sessions demo and reviewed last weeks notes for today's QC. Today I will work with P1. 
+
 
 # Friday-060522
 ## Hubert
