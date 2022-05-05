@@ -11,7 +11,7 @@ During the long weekend and yesterday, I have gone through the demos on Servlets
 ## Hubert
 aaa
 ## Silvan
-aaa
+Yesterday I reviewed the last 2 weeks notes for the QC today. On the weekend I'm going to work on the project.
 ## Tanuja
 aaa
 
