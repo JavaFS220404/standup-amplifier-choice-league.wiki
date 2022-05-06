@@ -18,7 +18,7 @@ Yesterday I have worked on Sessions demo and reviewed last weeks notes for today
 
 # Friday-060522
 ## Hubert
-Yesterday, I worked on my project. Today, I will continue to work on it.
+Yesterday, I worked on my project. During the weekend, I will continue to work on it.
 ## Silvan
 Yesterday I prepared for QC and worked a bit on the project. On the weekend I want to work more on the project.
 ## Tanuja
