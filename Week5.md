@@ -22,4 +22,4 @@ Yesterday, I worked on my project. Today, I will continue to work on it.
 ## Silvan
 Yesterday I prepared for QC and worked a bit on the project. On the weekend I want to work more on the project.
 ## Tanuja
-aaa
+Yesterday after QC, I worked with Reimbursement DAO and Service. Today I will continue working with same today. In the weekend I will start frontend for both User and Reimbursement. 
