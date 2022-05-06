@@ -9,7 +9,7 @@ During the long weekend and yesterday, I have gone through the demos on Servlets
 
 # Thursday-0505
 ## Hubert
-aaa
+Yesterday, I prepared myself for QC. Today, I will work on my Project1.
 ## Silvan
 Yesterday I reviewed the last 2 weeks notes for the QC today. On the weekend I'm going to work on the project.
 ## Tanuja
@@ -18,7 +18,7 @@ Yesterday I have worked on Sessions demo and reviewed last weeks notes for today
 
 # Friday-060522
 ## Hubert
-aaa
+Yesterday, I worked on my project. Today, I will continue to work on it.
 ## Silvan
 aaa
 ## Tanuja
