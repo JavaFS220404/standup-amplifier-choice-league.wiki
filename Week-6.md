@@ -1,6 +1,6 @@
 # Monday-090522
 ## Hubert
-
+Duirng the weekend, I worked on my Project1 and I prepared myself for quizzes. Today, I will continue to work on my project.
 ## Silvan
 On the weekend I prepared for the quizzes and worked on the project. Today I plan on working on the project.
 ## Tanuja
