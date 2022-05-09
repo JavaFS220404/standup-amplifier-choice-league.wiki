@@ -2,7 +2,7 @@
 ## Hubert
 
 ## Silvan
-
+On the weekend I prepared for the quizzes and worked on the project. Today I plan on working on the project.
 ## Tanuja
 
 # Tuesday-100522
