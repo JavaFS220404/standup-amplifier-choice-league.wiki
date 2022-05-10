@@ -1,6 +1,6 @@
 # Monday-090522
 ## Hubert
-Duirng the weekend, I worked on my Project1 and I prepared myself for quizzes. Today, I will continue to work on my project.
+During the weekend, I worked on my Project1 and I prepared myself for quizzes. Today, I will continue to work on my project.
 ## Silvan
 On the weekend I prepared for the quizzes and worked on the project. Today I plan on working on the project.
 ## Tanuja
@@ -8,7 +8,7 @@ During the weekend, I prepared for today's Quiz and worked on P1. Today I will c
 
 # Tuesday-100522
 ## Hubert
-
+Yesterday, I worked on my Project1. Today, I will continue to work on my project.
 ## Silvan
 Yesterday I worked on the project and now only the Resolving function for the Finance Manager is missing. I'm planning to do that tomorrow.
 ## Tanuja
