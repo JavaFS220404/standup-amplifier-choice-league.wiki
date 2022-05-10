@@ -12,6 +12,9 @@ Yesterday, I worked on my Project1. Today, I will continue to work on my project
 ## Silvan
 Yesterday I worked on the project and now only the Resolving function for the Finance Manager is missing. I'm planning to do that tomorrow.
 ## Tanuja
+Yesterday I worked on project and today I will continue to working on the same.
+
+
 
 # Wednesday-110522
 ## Hubert
