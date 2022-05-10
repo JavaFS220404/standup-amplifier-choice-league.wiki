@@ -10,7 +10,7 @@ During the weekend, I prepared for today's Quiz and worked on P1. Today I will c
 ## Hubert
 
 ## Silvan
-
+Yesterday I worked on the project and now only the Resolving function for the Finance Manager is missing. I'm planning to do that tomorrow.
 ## Tanuja
 
 # Wednesday-110522
