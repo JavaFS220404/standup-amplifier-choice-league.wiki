@@ -22,6 +22,8 @@ Yesterday I worked on project and today I will continue with project work.
 ## Silvan
 Yesterday I started reviewing the notes for the upcoming coding quiz. Today I plan to finish the project and continue to review the notes.
 ## Tanuja
+Yesterday I worked on project and today I will continue the same and try to complete the project work. Afterwards I will review notes for code quiz. 
+
 
 # Thursday-120522
 ## Hubert
