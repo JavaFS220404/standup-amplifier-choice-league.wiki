@@ -14,11 +14,9 @@ Yesterday I worked on the project and now only the Resolving function for the Fi
 ## Tanuja
 Yesterday I worked on project and today I will continue with project work.
 
-
-
 # Wednesday-110522
 ## Hubert
-
+Yesterday, I worked on my Project1. Today, I will focus on preparation for the cumulative quiz.
 ## Silvan
 Yesterday I started reviewing the notes for the upcoming coding quiz. Today I plan to finish the project and continue to review the notes.
 ## Tanuja
