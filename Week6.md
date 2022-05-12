@@ -27,7 +27,7 @@ Yesterday I worked on project and today I will continue the same and try to comp
 ## Hubert
 
 ## Silvan
-
+Yesterday I finished all the functionalities of my project. Today I'm planning on making t more beautiful with bootstrap and also prepare for the coding quiz today.
 ## Tanuja
 
 # Friday-130522
