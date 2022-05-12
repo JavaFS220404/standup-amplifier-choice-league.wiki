@@ -22,13 +22,13 @@ Yesterday I started reviewing the notes for the upcoming coding quiz. Today I pl
 ## Tanuja
 Yesterday I worked on project and today I will continue the same and try to complete the project work. Afterwards I will review notes for code quiz. 
 
-
 # Thursday-120522
 ## Hubert
-
+Yesterday, I finished the backend part of my project. Today, I will terminate my frontend part.
 ## Silvan
 Yesterday I finished all the functionalities of my project. Today I'm planning on making t more beautiful with bootstrap and also prepare for the coding quiz today.
 ## Tanuja
+
 
 # Friday-130522
 ## Hubert
