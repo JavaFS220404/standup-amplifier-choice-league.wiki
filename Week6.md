@@ -28,6 +28,7 @@ Yesterday, I finished the backend part of my project. Today, I will terminate my
 ## Silvan
 Yesterday I finished all the functionalities of my project. Today I'm planning on making t more beautiful with bootstrap and also prepare for the coding quiz today.
 ## Tanuja
+Yesterday I worked on project and today I will complete it. There is one functionality in Reimbursement that I need to test and then fixes in frontend.
 
 
 # Friday-130522
