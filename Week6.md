@@ -42,5 +42,6 @@ Yesterday I used bootstrap to make my html pages more beautiful. Today I'm going
 ## Hubert
 
 ## Silvan
-
+In this sprint the coding in Java worked very well. At the end of the last sprint I only had the DAOs and a console interface and in this sprint
+I had to implement all the frontend and the servlets. The coding worked well with only minor mistakes on my side. The javaScript was difficult for me because it was completly new for me. But in the end I got the result and funcionality I wanted, but I have some things I want to improve, f.e. The design of the webpages and more information about Users and Reimbursements, also I want to get all the test to successfully run.
 ## Tanuja
