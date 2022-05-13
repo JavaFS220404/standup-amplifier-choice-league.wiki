@@ -37,11 +37,14 @@ Yesterday I worked on project and today I will complete it. There is one functio
 ## Silvan
 Yesterday I used bootstrap to make my html pages more beautiful. Today I'm going to present my Project.
 ## Tanuja
+Yesterday I was testing Reimbursement functionality and making changes in HTML pages. Today I am going to test the whole Project functionality once before demo and will present it.
+
 
 # Retrospective
 ## Hubert
 
 ## Silvan
 In this sprint the coding in Java worked very well. At the end of the last sprint I only had the DAOs and a console interface and in this sprint
-I had to implement all the frontend and the servlets. The coding worked well with only minor mistakes on my side. The javaScript was difficult for me because it was completly new for me. But in the end I got the result and funcionality I wanted, but I have some things I want to improve, f.e. The design of the webpages and more information about Users and Reimbursements, also I want to get all the test to successfully run.
+I had to implement all the frontend and the servlets. The coding worked well with only minor mistakes on my side. The javaScript was difficult for me because it was completely new for me. But in the end I got the result and functionality I wanted, but I have some things I want to improve, f.e. The design of the webpages and more information about Users and Reimbursements, also I want to get all the test to successfully run.
 ## Tanuja
+In this sprint I mainly worked parts of the project which needs to be implemented using Servlets, Javascript and HTML. Coding in Java was easy for me. Designing HTML pages and writing Javascript code was little difficult for me in the beginning. But by the end of the sprint I have improved in those areas as well. I faced challenges in passing data between layers, I could solve a few and for others I need to look in to, through which I have got confidence to solve the coding issues myself. For the next sprint I want to learn to understand JUnit testcases and code accordingly. 
