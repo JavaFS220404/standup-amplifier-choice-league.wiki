@@ -35,5 +35,5 @@ Yesterday I worked on project and today I will complete it. There is one functio
 ## Hubert
 
 ## Silvan
-
+Yesterday I used bootstrap to make my html pages more beautiful. Today I'm going to present my Project.
 ## Tanuja
