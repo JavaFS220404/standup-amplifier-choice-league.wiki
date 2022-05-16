@@ -33,7 +33,7 @@ Yesterday I worked on project and today I will complete it. There is one functio
 
 # Friday-130522
 ## Hubert
-
+Yesterday, I continued to work on my Project1. Today, I will try to complete it.
 ## Silvan
 Yesterday I used bootstrap to make my html pages more beautiful. Today I'm going to present my Project.
 ## Tanuja
@@ -42,7 +42,7 @@ Yesterday I was testing Reimbursement functionality and making changes in HTML p
 
 # Retrospective
 ## Hubert
-
+During this sprint, I changed my console application in a user interface. I did so by adding controllers, servlets, HTML code and JS code. All the changes were completely new topics for me. It took me some time to make everything work together, but at the end I was able to prove that I am able to make my layers communicate together. After the presentation, I will add the missing components from the frontend part and do some styling on my application.
 ## Silvan
 In this sprint the coding in Java worked very well. At the end of the last sprint I only had the DAOs and a console interface and in this sprint
 I had to implement all the frontend and the servlets. The coding worked well with only minor mistakes on my side. The javaScript was difficult for me because it was completely new for me. But in the end I got the result and functionality I wanted, but I have some things I want to improve, f.e. The design of the webpages and more information about Users and Reimbursements, also I want to get all the test to successfully run.
