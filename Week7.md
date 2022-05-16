@@ -1,6 +1,6 @@
 # Monday-160522
 ## Hubert
-
+During the weekend, I made a new plan to complete my project1. Today, I will repeat the new topics we cover during training.
 ## Silvan
 On the weekend I did nothing for the training. Today I plan on reviewing the notes from the last weeks.
 ## Tanuja
