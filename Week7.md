@@ -4,7 +4,7 @@
 ## Silvan
 
 ## Tanuja
-
+Today I will review last week's and today's notes. 
 
 # Tuesday-170522
 ## Hubert
