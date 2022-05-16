@@ -4,7 +4,7 @@ During the weekend, I made a new plan to complete my project1. Today, I will rep
 ## Silvan
 On the weekend I did nothing for the training. Today I plan on reviewing the notes from the last weeks.
 ## Tanuja
-
+Today I will the notes from last two weeks along with today's notes.
 
 # Tuesday-170522
 ## Hubert
