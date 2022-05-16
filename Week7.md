@@ -2,9 +2,9 @@
 ## Hubert
 
 ## Silvan
-
+On the weekend I did nothing for the training. Today I plan on reviewing the notes from the last weeks.
 ## Tanuja
-Today I will review last week's and today's notes. 
+
 
 # Tuesday-170522
 ## Hubert
