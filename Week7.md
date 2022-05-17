@@ -12,7 +12,7 @@ Today I will the notes from last two weeks along with today's notes.
 ## Silvan
 Yesterday I review yesterdays notes and looked at the hackerrank problems we got. Today I plan on looking over the notes again.
 ## Tanuja
-
+Yester I reviewed training notes and practiced demos. Today I will be reviewing training notes. 
 
 # Wednesday-180522
 ## Hubert
