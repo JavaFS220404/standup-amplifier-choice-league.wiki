@@ -8,7 +8,7 @@ Today I will the notes from last two weeks along with today's notes.
 
 # Tuesday-170522
 ## Hubert
-
+Yesterday, my team and I tried to solve the challenges on HacherRank.com. Today, I will start to review the notes.
 ## Silvan
 Yesterday I review yesterdays notes and looked at the hackerrank problems we got. Today I plan on looking over the notes again.
 ## Tanuja
