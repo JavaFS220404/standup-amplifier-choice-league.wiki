@@ -18,7 +18,7 @@ Yester I reviewed training notes and practiced demos. Today I will be reviewing 
 ## Hubert
 
 ## Silvan
-
+Yesterday I just reviewed the notes. Today I'm looking forward to the new projects we are getting assigned to.
 ## Tanuja
 
 
