@@ -16,7 +16,7 @@ Yesterday I reviewed training notes and practiced demos. Today I will be reviewi
 
 # Wednesday-180522
 ## Hubert
-
+Yesterday, I reviewed the notes. Today, I will continue to review them.
 ## Silvan
 Yesterday I just reviewed the notes. Today I'm looking forward to the new projects we are getting assigned to.
 ## Tanuja
@@ -25,7 +25,7 @@ Yesterday I reviewed training notes. Today I will be reviewing training notes an
 
 # Thursday-190522
 ## Hubert
-
+Yesterday, I gave a look to yesterday's contents. Today, I will finish to learn them.
 ## Silvan
 Yesterday I review the training notes. Today I'm looking forward to the new project.
 ## Tanuja
