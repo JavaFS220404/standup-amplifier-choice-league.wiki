@@ -25,7 +25,7 @@ Yesterday I reviewed training notes. Today I will be reviewing training notes an
 
 # Thursday-190522
 ## Hubert
-Yesterday, I gave a look to yesterday's contents. Today, I will finish to learn them.
+Yesterday, I gave a look to yesterday's contents. Today, I will finish learning them.
 ## Silvan
 Yesterday I review the training notes. Today I'm looking forward to the new project.
 ## Tanuja
