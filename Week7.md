@@ -27,7 +27,7 @@ Yesterday I reviewed training notes. Today I will be reviewing training notes an
 ## Hubert
 
 ## Silvan
-
+Yesterday I review the training notes. Today I'm looking forward to the new project.
 ## Tanuja
 
 
