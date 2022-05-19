@@ -29,6 +29,7 @@ Yesterday, I gave a look to yesterday's contents. Today, I will finish learning 
 ## Silvan
 Yesterday I review the training notes. Today I'm looking forward to the new project.
 ## Tanuja
+Yesterday I completed the exercise. Today I'm looking forward to the new project.
 
 
 # Friday-200522
