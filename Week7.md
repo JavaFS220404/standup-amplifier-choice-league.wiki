@@ -38,6 +38,5 @@ Yesterday I completed the exercise. Today I'm looking forward to the new project
 ## Jawdat
 
 ## Silvan
-
+Yesterday I just reviewed my notes and didn't do anything else. Today I'm planning to think about the project.
 ## Tanuja
-Yesterday I reviewed 4th, 5th weeks notes and spent sometime to understand Superheros api. Today I am planning work with project.
