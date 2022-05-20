@@ -36,7 +36,7 @@ Yesterday I completed the exercise. Today I'm looking forward to the new project
 ## Hubert
 Yesterday, I prepared for the QC. Today, I will start to work on Project2.
 ## Jawdat
-
+Yesterday we had the project 2 and then i got my new team we discuss the project idea and what should have as requirement then we did prepare for QC that what didn't happen in afternoon i see videos about API.
 ## Silvan
 Yesterday I just reviewed my notes and didn't do anything else. Today I'm planning to think about the project.
 ## Tanuja
