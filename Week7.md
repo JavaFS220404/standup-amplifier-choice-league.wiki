@@ -40,3 +40,4 @@ Yesterday we had the project 2 and then i got my new team we discuss the project
 ## Silvan
 Yesterday I just reviewed my notes and didn't do anything else. Today I'm planning to think about the project.
 ## Tanuja
+Yesterday I have reviewed 4th, 5th notes and spent sometime to understand Superheros api, which we decided to use for Project2. Today I will work with project planning. 
