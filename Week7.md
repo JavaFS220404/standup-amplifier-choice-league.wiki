@@ -40,3 +40,4 @@ Yesterday I completed the exercise. Today I'm looking forward to the new project
 ## Silvan
 
 ## Tanuja
+Yesterday I reviewed 4th, 5th weeks notes and spent sometime to understand Superheros api. Today I am planning work with project.
