@@ -34,7 +34,7 @@ Yesterday I completed the exercise. Today I'm looking forward to the new project
 
 # Friday-200522
 ## Hubert
-Yesterday, I prepared for the QC. Today, I will start to work on the Project2.
+Yesterday, I prepared for the QC. Today, I will start to work on Project2.
 ## Jawdat
 
 ## Silvan
