@@ -7,6 +7,7 @@ Today we're going to set the first step and plan our project.
 ## Silvan
 Over the weekend I review the notes for the quizzes and the 1on1s today. Today I plan to plan the project with my team.
 ## Tanuja
+During the weekend I prepared for QC and today I will be participating in Project 2 planning.
 
 
 # Tuesday-240522
