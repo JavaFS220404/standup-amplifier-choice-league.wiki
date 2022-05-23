@@ -6,6 +6,7 @@
 ## Silvan
 
 ## Tanuja
+During the weekend I prepared for QC and today I will be participating in Project 2 planning.
 
 
 # Tuesday-240522
