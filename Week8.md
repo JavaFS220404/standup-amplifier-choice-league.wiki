@@ -1,6 +1,6 @@
 # Monday-230522
 ## Hubert
-
+During the weekend, I reviewed the notes for quizzes and QCs. Today, I will plan the next steps of Project2 with my team.
 ## Jawdat
 at the weekend I prepared for the quiz today and I did see again the Spring and how it is used with the hibernate framework.
 Today we're going to set the first step and plan our project.
