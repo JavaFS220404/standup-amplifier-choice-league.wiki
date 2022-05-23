@@ -2,7 +2,8 @@
 ## Hubert
 
 ## Jawdat
-
+at the weekend I prepared for the quiz today and I did see again the Spring and how it is used with the hibernate framework.
+Today we're going to set the first step and plan our project.
 ## Silvan
 Over the weekend I review the notes for the quizzes and the 1on1s today. Today I plan to plan the project with my team.
 ## Tanuja
