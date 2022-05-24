@@ -16,7 +16,7 @@ During the weekend I prepared for QC and today I will be participating in Projec
 ## Jawdat
 
 ## Silvan
-
+Yesterday, I coded the DAO for the Heroes in our project. Today I'm planning to prepare for tomorrows qc and make my portfolio.
 ## Tanuja
 
 
