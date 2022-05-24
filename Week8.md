@@ -18,7 +18,7 @@ yesterday we did plan to start with the project, and we did start and to day I a
 ## Silvan
 Yesterday, I coded the DAO for the Heroes in our project. Today I'm planning to prepare for tomorrows qc and make my portfolio.
 ## Tanuja
-
+Yesterday I have taken part in P2 planning and worked with UserDAO. Today I will review training notes and prepare for QC.
 
 # Wednesday-250522
 ## Hubert
