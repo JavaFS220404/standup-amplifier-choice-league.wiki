@@ -12,7 +12,7 @@ During the weekend I prepared for QC and today I will be participating in Projec
 
 # Tuesday-240522
 ## Hubert
-
+Yesterday, my team and I started to work on the project by creating daos and models. Today, I will prepare for QCs.
 ## Jawdat
 yesterday we did plan to start with the project, and we did start and to day I am going to prepare for QC for tomorrow
 ## Silvan
