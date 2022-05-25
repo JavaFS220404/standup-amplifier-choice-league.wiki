@@ -22,7 +22,7 @@ Yesterday I have taken part in P2 planning and worked with UserDAO. Today I will
 
 # Wednesday-250522
 ## Hubert
-
+Yesterday, I reviewed the content for QCs. Today, I will add something to Project2.
 ## Jawdat
 yesterday we started with spring boot, and we had a demo of how e can use it and then and the afternoon I repeat this demo to understand more the terminology, today I should prepare for my QC.
 ## Silvan
