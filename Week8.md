@@ -26,7 +26,7 @@ Yesterday I have taken part in P2 planning and worked with UserDAO. Today I will
 ## Jawdat
 
 ## Silvan
-
+Yesterday I finished the exercise Tim gave us, and I prepared for QC today. Today I'm going to attend the QC.
 ## Tanuja
 
 
