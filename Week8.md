@@ -24,7 +24,7 @@ Yesterday I have taken part in P2 planning and worked with UserDAO. Today I will
 ## Hubert
 
 ## Jawdat
-
+yesterday we started with spring boot, and we had a demo of how e can use it and then and the afternoon I repeat this demo to understand more the terminology, today I should prepare for my QC.
 ## Silvan
 Yesterday I finished the exercise Tim gave us, and I prepared for QC today. Today I'm going to attend the QC.
 ## Tanuja
