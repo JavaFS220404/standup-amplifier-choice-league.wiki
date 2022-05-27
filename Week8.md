@@ -43,7 +43,7 @@ Yesterday I have completed the task related to Todo application and reviewed not
 
 # Friday-270522
 ## Hubert
-
+Yesterday, I reviewed this week's notes. During the weekend, I will prepare for quizzes.
 ## Jawdat
 yesterday  I read the Spring Data and the Transaction that we are going to learn about today.
 ## Silvan
