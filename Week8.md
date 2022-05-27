@@ -47,5 +47,5 @@ Yesterday I have completed the task related to Todo application and reviewed not
 ## Jawdat
 
 ## Silvan
-
+On the weekend I'm planning on review this weeks notes and working on the project.
 ## Tanuja
