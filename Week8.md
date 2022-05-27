@@ -45,7 +45,7 @@ Yesterday I have completed the task related to Todo application and reviewed not
 ## Hubert
 
 ## Jawdat
-
+yesterday  I read the Spring Data and the Transaction that we are going to learn about today.
 ## Silvan
 On the weekend I'm planning on review this weeks notes and working on the project.
 ## Tanuja
