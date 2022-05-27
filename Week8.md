@@ -49,3 +49,5 @@ yesterday  I read the Spring Data and the Transaction that we are going to learn
 ## Silvan
 On the weekend I'm planning on review this weeks notes and working on the project.
 ## Tanuja
+Today I will review training notes and work with project if any.
+
