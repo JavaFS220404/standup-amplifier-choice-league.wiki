@@ -6,7 +6,7 @@ over the weekend I prepared for the quizzes of today and today we as a team shou
 ## Silvan
 Over the weekend I prepared for the quizzes and the 1on1s today. Today I plan on working on the project.
 ## Tanuja
-During the weekend I reviewed notes for today's Quiz and Today after 1&1, I will work on P2.
+During the weekend I reviewed notes for today's Quiz and today after 1&1, I will work on P2.
 
 
 # Tuesday-310522
