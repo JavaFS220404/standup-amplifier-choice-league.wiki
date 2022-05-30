@@ -4,7 +4,7 @@
 ## Jawdat
 
 ## Silvan
-
+Over the weekend I prepared for the quizzes and the 1on1s today. Today I plan on working on the project.
 ## Tanuja
 
 
