@@ -1,6 +1,6 @@
 # Monday-30052022
 ## Hubert
-
+During the weekend, I reviewed content for quizzes and mock interviews. Today, my team and I will work on Project2.
 ## Jawdat
 over the weekend I prepared for the quizzes of today and today we as a team should make progress in our project.
 ## Silvan
