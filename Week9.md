@@ -2,7 +2,7 @@
 ## Hubert
 
 ## Jawdat
-
+over the weekend I prepared for the quizzes of today and today we as a team should make progress in our project.
 ## Silvan
 Over the weekend I prepared for the quizzes and the 1on1s today. Today I plan on working on the project.
 ## Tanuja
