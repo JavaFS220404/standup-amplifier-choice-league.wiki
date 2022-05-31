@@ -11,7 +11,7 @@ During the weekend I reviewed notes for today's Quiz and today after 1&1, I will
 
 # Tuesday-310522
 ## Hubert
-
+Yesterday, we worked on Project2 and added Controllers and Services. Today, I will prepare for QCs.
 ## Jawdat
 
 ## Silvan
