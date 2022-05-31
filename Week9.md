@@ -15,7 +15,7 @@ During the weekend I reviewed notes for today's Quiz and today after 1&1, I will
 ## Jawdat
 
 ## Silvan
-
+Yesterday, we added the Controller and the Service layer to our project for Users and Heroes. Today I plan to review the note for QC on thursday.
 ## Tanuja
 
 
