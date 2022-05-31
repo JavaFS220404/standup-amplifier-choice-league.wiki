@@ -16,9 +16,9 @@ Yesterday, we worked on Project2 and added Controllers and Services. Today, I wi
 yesterday we made the quiz and was very good, then we discuss the plan to work on the project, and we did that after the one-to-ones with Tim.
 
 ## Silvan
-Yesterday, we added the Controller and the Service layer to our project for Users and Heroes. Today I plan to review the note for QC on thursday.
+Yesterday, we added the Controller and the Service layer to our project for Users and Heroes. Today I plan to review the note for QC on Thursday.
 ## Tanuja
-
+Yesterday, we worked with P2, installed Angular and Node Js. Today I will review the training notes. 
 
 # Wednesday-010622
 ## Hubert
