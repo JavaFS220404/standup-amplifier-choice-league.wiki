@@ -13,6 +13,7 @@ During the weekend I reviewed notes for today's Quiz and today after 1&1, I will
 ## Hubert
 Yesterday, we worked on Project2 and added Controllers and Services. Today, I will prepare for QCs.
 ## Jawdat
+yesterday we made the quiz and was very good, then we discuss the plan to work on the project, and we did that after the one-to-ones with Tim.
 
 ## Silvan
 Yesterday, we added the Controller and the Service layer to our project for Users and Heroes. Today I plan to review the note for QC on thursday.
