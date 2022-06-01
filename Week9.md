@@ -28,7 +28,7 @@ yesterday we did start with angular, and we have learned about components, in th
 ## Silvan
 Yesterday I prepared for QC on thursday. Today I'm going to do the same.
 ## Tanuja
-
+Yesterday I have gone through the training notes and also RevaturePro content for Spring. Today I will review the training notes.
 
 
 # Thursday-020622
