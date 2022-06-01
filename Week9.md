@@ -22,7 +22,7 @@ Yesterday, we worked with P2, installed Angular and Node Js. Today I will review
 
 # Wednesday-010622
 ## Hubert
-Yesterday, I reviewed the content about AngularJS. Today, I will prepare for QCs.
+Yesterday, I reviewed the content about Angular. Today, I will prepare for QCs.
 ## Jawdat
 yesterday we did start with angular, and we have learned about components, in the afternoon I leaned for QC.
 ## Silvan
