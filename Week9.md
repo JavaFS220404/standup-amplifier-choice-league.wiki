@@ -26,7 +26,7 @@ Yesterday, we worked with P2, installed Angular and Node Js. Today I will review
 ## Jawdat
 
 ## Silvan
-
+Yesterday I prepared for QC on thursday. Today I'm going to do the same.
 ## Tanuja
 
 
