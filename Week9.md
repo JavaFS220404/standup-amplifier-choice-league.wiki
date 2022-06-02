@@ -35,7 +35,7 @@ Yesterday I have gone through the training notes and also RevaturePro content fo
 ## Hubert
 Yesterday, I reviewed notes for QCs. Today, I will try to go forward with Project2.
 ## Jawdat
-
+yesterday we did an exercise about the Angular, and today we have the QC in the afternoon, I prepared for that.
 ## Silvan
 Yesterday I prepared for QC and pushed an Angular Application to the Frontend for our project2. 
 ## Tanuja
