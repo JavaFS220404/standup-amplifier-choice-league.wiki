@@ -33,7 +33,7 @@ Yesterday I have gone through the training notes and also RevaturePro content fo
 
 # Thursday-020622
 ## Hubert
-
+Yesterday, I reviewed notes for QCs. Today, I will try to go forward with Project2.
 ## Jawdat
 
 ## Silvan
