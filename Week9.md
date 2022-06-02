@@ -37,7 +37,7 @@ Yesterday I have gone through the training notes and also RevaturePro content fo
 ## Jawdat
 
 ## Silvan
-
+Yesterday I prepared for QC and pushed an Angular Application to the Frontend for our project2. 
 ## Tanuja
 
 
