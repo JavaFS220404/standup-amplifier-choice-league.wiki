@@ -49,4 +49,5 @@ yesterday we did QC and more learned about angular, today we are going to do Dem
 ## Silvan
 Yesterday I looked over the notes. Today I plan on looking into project 2.
 ## Tanuja
+Yesterday I prepared for QC. Today I will work with Demo and also planning to work with P2
 
