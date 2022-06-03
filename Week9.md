@@ -47,6 +47,6 @@ Yesterday I have prepared for QC. Today I will review the training notes.
 ## Jawdat
 
 ## Silvan
-
+Yesterday I looked over the notes. Today I plan on looking into project 2.
 ## Tanuja
 
