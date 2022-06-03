@@ -45,7 +45,7 @@ Yesterday I have prepared for QC. Today I will review the training notes.
 ## Hubert
 Yesterday, I reviewed the content for today's demo. During the break, we will work on Project2.
 ## Jawdat
-
+yesterday we did QC and more learned about angular, today we are going to do Demo for hole spring application with the Angular
 ## Silvan
 Yesterday I looked over the notes. Today I plan on looking into project 2.
 ## Tanuja
