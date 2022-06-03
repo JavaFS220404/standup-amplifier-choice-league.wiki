@@ -43,7 +43,7 @@ Yesterday I have prepared for QC. Today I will review the training notes.
 
 # Friday-030622
 ## Hubert
-
+Yesterday, I reviewed the content for today's demo. During the break, we will work on Project2.
 ## Jawdat
 
 ## Silvan
