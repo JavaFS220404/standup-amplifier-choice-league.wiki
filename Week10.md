@@ -5,7 +5,7 @@ During the break, I worked on Project2 with my team and I studied for Quizzes an
 
 
 ## Silvan
-
+Over the weekend I worked with my team on our project. We fixed some minor bugs and added most of the frontend part. I also prepared for quizzes and the 1on1s. Today I'm going to continue working on the project.
 ## Tanuja
 
 
