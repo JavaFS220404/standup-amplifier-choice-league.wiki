@@ -3,11 +3,10 @@
 During the break, I worked on Project2 with my team and I studied for Quizzes and Mock Interviews. Today, I will continue to work on P2.
 ## Jawdat
 over the weekend, I worked on the project and the quiz, and yesterday we met as together to work on the project. Today after one to one we will continue where we left off.
-
-
 ## Silvan
 Over the weekend I worked with my team on our project. We fixed some minor bugs and added most of the frontend part. I also prepared for quizzes and the 1on1s. Today I'm going to continue working on the project.
 ## Tanuja
+During the weekend, I prepared for today's Quiz and also worked with Project 2 together with Team, implemented functionality for adding Hero.
 
 
 # Wednesday-080622
