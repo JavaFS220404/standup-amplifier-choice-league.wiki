@@ -1,15 +1,4 @@
-# Monday-
-## Hubert
-
-## Jawdat
-
-## Silvan
-
-## Tanuja
-
-
-
-# Tuesday
+# Tuesday-070622
 ## Hubert
 
 ## Jawdat
@@ -20,7 +9,7 @@
 ## Tanuja
 
 
-# Wednesday
+# Wednesday-080622
 ## Hubert
 
 ## Jawdat
@@ -30,8 +19,7 @@
 ## Tanuja
 
 
-
-# Thursday
+# Thursday-090622
 ## Hubert
 
 ## Jawdat
@@ -41,7 +29,7 @@
 ## Tanuja
 
 
-# Friday
+# Friday-100622
 ## Hubert
 
 ## Jawdat
