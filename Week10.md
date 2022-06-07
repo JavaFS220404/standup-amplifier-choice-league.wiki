@@ -2,6 +2,7 @@
 ## Hubert
 During the break, I worked on Project2 with my team and I studied for Quizzes and Mock Interviews. Today, I will continue to work on P2.
 ## Jawdat
+over the weekend, I worked on the project and the quiz, and yesterday we met as together to work on the project. Today after one to one we will continue where we left off.
 
 
 ## Silvan
