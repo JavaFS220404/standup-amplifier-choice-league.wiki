@@ -6,7 +6,7 @@ over the weekend, I worked on the project and the quiz, and yesterday we met as 
 ## Silvan
 Over the weekend I worked with my team on our project. We fixed some minor bugs and added most of the frontend part. I also prepared for quizzes and the 1on1s. Today I'm going to continue working on the project.
 ## Tanuja
-During the weekend, I prepared for today's Quiz and also worked with Project 2 together with Team, implemented functionality for adding Hero.
+During the weekend, I prepared for today's Quiz and also worked with Project 2 together with Team, implemented functionality for adding Hero. Today after 1&1, I will continue to work with P2.
 
 
 # Wednesday-080622
