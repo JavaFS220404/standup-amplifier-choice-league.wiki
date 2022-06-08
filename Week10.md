@@ -13,7 +13,7 @@ During the weekend, I prepared for today's Quiz and also worked with Project 2 t
 ## Hubert
 
 ## Jawdat
-
+yesterday was about the project and quiz, today I will work on the project.
 ## Silvan
 Yesterday I worked on the project. Today I'm planning to work on the project again.
 ## Tanuja
