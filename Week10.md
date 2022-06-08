@@ -15,7 +15,7 @@ During the weekend, I prepared for today's Quiz and also worked with Project 2 t
 ## Jawdat
 
 ## Silvan
-
+Yesterday I worked on the project. Today I'm planning to work on the project again.
 ## Tanuja
 
 
