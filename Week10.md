@@ -17,7 +17,7 @@ yesterday was about the project and quiz, today I will work on the project.
 ## Silvan
 Yesterday I worked on the project. Today I'm planning to work on the project again.
 ## Tanuja
-
+Yesterday I worked on the project and today I will continue with the project work. 
 
 # Thursday-090622
 ## Hubert
