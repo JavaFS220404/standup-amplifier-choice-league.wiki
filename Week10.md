@@ -27,6 +27,7 @@ yesterday we got an introduction about Docker and we our team worked on the Proj
 ## Silvan
 Yesterday I worked on the project. Today I'm planning to work on the project again.
 ## Tanuja
+Yesterday I worked on the project and today I will continue with the project work. 
 
 
 # Friday-100622
