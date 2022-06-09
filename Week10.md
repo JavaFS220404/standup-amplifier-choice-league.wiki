@@ -23,7 +23,7 @@ Yesterday I worked on the project and today I will continue with the project wor
 ## Hubert
 Yesterday, we worked on Project2. Today, we will try to finish it.
 ## Jawdat
-
+yesterday we got an introduction about Docker and we our team worked on the Project, at the afternoon i prepared for QC's Today.
 ## Silvan
 Yesterday I worked on the project. Today I'm planning to work on the project again.
 ## Tanuja
