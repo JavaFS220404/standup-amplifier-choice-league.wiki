@@ -11,7 +11,7 @@ During the weekend, I prepared for today's Quiz and also worked with Project 2 t
 
 # Wednesday-080622
 ## Hubert
-
+Yesterday, we worked on Project2. Today, we will continue.
 ## Jawdat
 yesterday was about the project and quiz, today I will work on the project.
 ## Silvan
@@ -21,7 +21,7 @@ Yesterday I worked on the project and today I will continue with the project wor
 
 # Thursday-090622
 ## Hubert
-
+Yesterday, we worked on Project2. Today, we will try to finish it.
 ## Jawdat
 
 ## Silvan
