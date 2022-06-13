@@ -42,7 +42,7 @@ Yesterday I worked on the project and today we will present our project.
 
 # Retrospective 130622
 ## Hubert
-
+In this sprint, our teamwork was positive. Communication and collaboration were effective, maybe we should have done better from an organizational point of view. We realized most of the functionalities we decided to implement. In the next sprint, we will add missing features, such as fighting with created heroes. It would be great to write more JUnit tests and make the layout of our application nicer.
 ## Jawdat
 It was pretty much good, as a team we share the idea, the problem, and tasks.
 What i am going to improve in next sprint that i would resolve typing issue.
