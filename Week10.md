@@ -50,4 +50,5 @@ i want as well to improve the styling webpage. In frontend, I think that i need 
 ## Silvan
 In this sprint the devoloping as a team went very well. We should have started with some things like the JUnit tests earlier, so that we could have implemented more. The working on the backend went smooth and everyone did their job well, only some minor changes needed to be done while working on the frontend (e.g. we needed a new method). In the next sprint I would focus on adding the functionalities of Updating the Userinformation, adding more JUnit tests, let the user select his own character in the fight and also the styling of the webpages and refactor the hero logic from the frontend in multiple components.
 ## Tanuja
+In this project I have learnt developing Spring application Angular as frontend, how to consume a RESTful api. I have also learnt applying styling to HTML pages using bootstrap.For the next sprint I would like to concentrate more on TDD using JUnit.
 
