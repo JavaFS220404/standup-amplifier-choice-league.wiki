@@ -44,7 +44,9 @@ Yesterday I worked on the project and today we will present our project.
 ## Hubert
 
 ## Jawdat
-
+It was pretty much good, as a team we share the idea, the problem, and tasks.
+What i am going to improve in next sprint that i would resolve typing issue.
+i want as well to improve the styling webpage. In frontend, I think that i need more time to add the functionality that we need because that was new to work with Angular.
 ## Silvan
 In this sprint the devoloping as a team went very well. We should have started with some things like the JUnit tests earlier, so that we could have implemented more. The working on the backend went smooth and everyone did their job well, only some minor changes needed to be done while working on the frontend (e.g. we needed a new method). In the next sprint I would focus on adding the functionalities of Updating the Userinformation, adding more JUnit tests, let the user select his own character in the fight and also the styling of the webpages and refactor the hero logic from the frontend in multiple components.
 ## Tanuja
