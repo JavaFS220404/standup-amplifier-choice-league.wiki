@@ -32,7 +32,7 @@ Yesterday I worked on the project and today I will continue with the project wor
 
 # Friday-100622
 ## Hubert
-
+Yesterday, we worked on Project2. During the weekend, I will prepare for quiz and QC.
 ## Jawdat
 
 ## Silvan
