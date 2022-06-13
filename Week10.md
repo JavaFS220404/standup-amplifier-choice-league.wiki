@@ -39,3 +39,13 @@ Yesterday I worked on the project and today I will continue with the project wor
 Yesterday I worked on the project and attended the QC. Today I plan on prepare the presentation and present our project.
 ## Tanuja
 Yesterday I worked on the project and today we will present our project.
+
+# Retrospective 130622
+## Hubert
+
+## Jawdat
+
+## Silvan
+
+## Tanuja
+
